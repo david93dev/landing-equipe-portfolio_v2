@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Equipe Orion — Portfólio</title>
+    <meta
+      name="description"
+      content="Landing page da equipe Orion: integrantes, skills, projetos e contato."
+    />
+    <meta name="theme-color" content="#0b0b0b" />
+    <meta property="og:title" content="Equipe Orion — Portfólio" />
+    <meta
+      property="og:description"
+      content="Conheça a equipe, veja projetos e entre em contato."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/png" href="./assets/icons/favicon.png" />
+    <link rel="shortcut icon" href="./assets/icons/favicon.ico" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Ir para o conteúdo</a>
+    <header class="site-header" id="topo">
+      <div class="container header__container">
+        <a href="#" class="logo" aria-label="Página inicial">Equipe Orion</a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-controls="site-nav"
+          aria-expanded="false"
+          aria-label="Abrir menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav
+          id="site-nav"
+          class="nav"
+          role="navigation"
+          aria-label="Navegação principal"
+        >
+          <ul class="nav__list">
+            <li><a class="nav__link" href="#hero">Início</a></li>
+            <li><a class="nav__link" href="#sobre-geral">Sobre</a></li>
+            <li><a class="nav__link" href="#integrantes">Integrantes</a></li>
+            <li><a class="nav__link" href="#m-ava">Ava</a></li>
+            <li><a class="nav__link" href="#m-joao">João</a></li>
+            <li><a class="nav__link" href="#m-maria">Maria</a></li>
+            <li><a class="nav__link" href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section id="hero" class="hero section">
+        <div class="container hero__container">
+          <div class="hero__content">
+            <h1 class="hero__title">Equipe Orion</h1>
+            <p class="hero__subtitle">
+              Três devs, um objetivo: criar experiências web acessíveis, rápidas
+              e bonitas.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#integrantes"
+                >Conheça a equipe</a
+              >
+              <a class="btn btn--ghost" href="#contato">Contato geral</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Integrantes (overview) -->
+      <section id="integrantes" class="section section--alt">
+        
+         <!-- Sobre Geral -->
+      <section id="sobre-geral" class="section section--padded">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title">Sobre a Equipe Orion</h2>
+            <p class="section__subtitle">
+              Timeship ágil, foco em entregas e qualidade.
+            </p>
+          </header>
+          <p class="lead">
+            Somos uma equipe multidisciplinar com experiência em front-end,
+            back-end e DevOps. Priorizamos acessibilidade, performance e
+            segurança, com processos ágeis e colaboração contínua.
+          </p>
+        </div>
+     
+      </section>
+
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title">Integrantes</h2>
+            <p class="section__subtitle">
+              Clique para ver os detalhes de cada pessoa.
+            </p>
+          </header>
+          <div class="team">
+            <a
+              class="card team__item"
+              href="#m-ava"
+              aria-label="Ver perfil de Ava Neuron"
+            >
+              
+              <div class="card__body">
+                <h3 class="card__title">Ava Neuron</h3>
+                <p class="card__role">Front-end Developer</p>
+                <p class="card__text">Acessibilidade, performance e UX.</p>
+              </div>
+            </a>
+           
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Membro: Ava ============ -->
+      <section id="m-ava" class="section section--padded member">
+        <div class="container">
+          <div class="member__grid">
+            <img
+              class="member__photo"
+              src="./assets/img/team-1.jpg"
+              alt="Foto de Ava Neuron"
+              width="720"
+              height="720"
+            />
+
+            <div class="member__about">
+              <header class="section__header">
+                <h2 class="section__title">Ava Neuron</h2>
+                <p class="section__subtitle">Front-end Developer</p>
+                <p class="section__subtitle">Campina Grande, PB</p>
+                <p class="section__subtitle">32 Anos</p>
+              </header>
+
+              
+              <h3>Skills</h3>
+              <ul class="skills">
+                <li class="skill">HTML5</li>
+                <li class="skill">CSS3</li>
+                <li class="skill">JavaScript</li>
+                <li class="skill">React</li>
+                <li class="skill">Acessibilidade</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3>Sobre</h3>
+              <p>
+                Focada em acessibilidade, performance e design centrado no
+                usuário. Curte Tailwind, Next.js e UI moderna.
+              </p>
+
+          <h3 class="mt-24">Projeto em destaque</h3>
+          <div class="cards-container">
+            <article
+            class="card project"
+            data-project="ava-1"
+            tabindex="0"
+            aria-label="Abrir detalhes do projeto da Ava"
+          >
+            <img
+              class="card__img"
+              src="./assets/img/ava-project.jpg"
+              alt="Capa do projeto da Ava"
+            />
+            <div class="card__body">
+              <h4 class="card__title">UI Kit Acessível</h4>
+              <p class="card__text">
+                Biblioteca de componentes com foco em WCAG e performance.
+              </p>
+              <div class="card__actions">
+                <a class="btn btn--sm" href="#" data-open-modal="ava-1"
+                  >Ver detalhes</a
+                >
+                <a
+                  class="btn btn--sm btn--ghost"
+                  href="#"
+                  aria-label="Repositório Ava"
+                  >Repositório</a
+                >
+              </div>
+            </div>
+          </article>
+          <article
+            class="card project"
+            data-project="ava-1"
+            tabindex="0"
+            aria-label="Abrir detalhes do projeto da Ava"
+          >
+            <img
+              class="card__img"
+              src="./assets/img/ava-project.jpg"
+              alt="Capa do projeto da Ava"
+            />
+            <div class="card__body">
+              <h4 class="card__title">UI Kit Acessível</h4>
+              <p class="card__text">
+                Biblioteca de componentes com foco em WCAG e performance.
+              </p>
+              <div class="card__actions">
+                <a class="btn btn--sm" href="#" data-open-modal="ava-1"
+                  >Ver detalhes</a
+                >
+                <a
+                  class="btn btn--sm btn--ghost"
+                  href="#"
+                  aria-label="Repositório Ava"
+                  >Repositório</a
+                >
+              </div>
+            </div>
+          </article>
+          </div>
+          
+
+          <h3 class="mt-24">Redes</h3>
+          <ul class="social">
+            <li><a href="#" aria-label="GitHub da Ava">GitHub</a></li>
+            <li><a href="#" aria-label="LinkedIn da Ava">LinkedIn</a></li>
+            <li>
+              <a href="mailto:ava@example.com" aria-label="E-mail da Ava"
+                >E-mail</a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contato Geral -->
+      <section id="contato" class="section section--alt">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title">Contato Geral</h2>
+            <p class="section__subtitle">Fale com a equipe</p>
+          </header>
+
+          <form id="contact-form" class="form" novalidate>
+            <div class="form__field">
+              <label for="name">Nome completo</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                placeholder="Seu nome e sobrenome"
+                required
+              />
+              <small
+                class="form__error"
+                id="error-name"
+                aria-live="polite"
+              ></small>
+            </div>
+
+            <div class="form__field">
+              <label for="email">E-mail</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="voce@exemplo.com"
+                required
+              />
+              <small
+                class="form__error"
+                id="error-email"
+                aria-live="polite"
+              ></small>
+            </div>
+
+            <div class="form__field">
+              <label for="message">Mensagem</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Escreva sua mensagem"
+                required
+              ></textarea>
+              <small
+                class="form__error"
+                id="error-message"
+                aria-live="polite"
+              ></small>
+            </div>
+
+            <button type="submit" class="btn btn--primary">Enviar</button>
+            <p
+              class="form__success"
+              id="form-success"
+              role="status"
+              aria-live="polite"
+              hidden
+            >
+              Mensagem enviada com sucesso! 🚀
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Modal -->
+    <div
+      class="modal"
+      id="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal__overlay" data-close-modal></div>
+      <div class="modal__content" role="document">
+        <button class="modal__close" id="modal-close" aria-label="Fechar modal">
+          ×
+        </button>
+        <img id="modal-img" src="" alt="" loading="lazy" />
+        <h3 id="modal-title" class="modal__title"></h3>
+        <p id="modal-desc" class="modal__desc"></p>
+        <a
+          id="modal-link"
+          class="btn btn--sm"
+          href="#"
+          target="_blank"
+          rel="noopener"
+          >Abrir repositório</a
+        >
+      </div>
+    </div>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Voltar ao topo">
+      ↑
+    </button>
+
+    <footer class="footer">
+      <div class="container footer__container">
+        <p>
+          © <span id="year"></span> Equipe Orion — Todos os direitos reservados.
+        </p>
+        <ul class="social">
+          <li><a href="#m-ava" aria-label="Perfil Ava">Ava</a></li>
+          <li><a href="#m-joao" aria-label="Perfil João">João</a></li>
+          <li><a href="#m-maria" aria-label="Perfil Maria">Maria</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="./js/main.js" defer></script>
+  </body>
+</html>
